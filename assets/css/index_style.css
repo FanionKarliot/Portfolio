@@ -1,0 +1,27 @@
+/* Import des composants spécifiques à la page index */
+@import url('index/header.css');
+@import url('index/hero.css');
+@import url('index/about.css');
+@import url('index/skills.css');
+@import url('index/projects.css');
+@import url('index/contact.css');
+@import url('index/footer.css');
+
+/* Animations globales */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* .main {
+    padding: 2rem;
+} */
+
+section {
+    padding: 2rem;
+}

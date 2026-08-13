@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Favicon (icône vide par défaut, à remplacer) -->
+    <link rel="icon" href="./assets/images/profile_photo.png" type="image/png">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="assets/fontawesome-free-6.1.1-web/css/all.min.css">
+    
+    <!-- Styles globaux -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Styles spécifiques à la page index (importe les composants) -->
+    <link rel="stylesheet" href="assets/css/index_style.css">
+    
+    <title>MonPortfolio - Designer & Développeur Web</title>
+</head>
+<body>
+    <!-- ==================== OVERLAY MOBILE ==================== -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ==================== HEADER ==================== -->
+    <header id="header">
+        <nav>
+            <a href="#" class="logo">&lt;<span>M</span>onPortfolio /&gt;</a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" data-nav>À propos</a></li>
+                <li><a href="#skills" data-nav>Compétences</a></li>
+                <li><a href="#projects" data-nav>Projets</a></li>
+                <li><a href="#contact" data-nav>Contact</a></li>
+                <li><a href="#" class="btn-resume">CV ↗</a></li>
+            </ul>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- ==================== HERO ==================== -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content fade-in">
+                    <p class="greeting">👋 Bonjour, je suis</p>
+                    <h1>Designer <span class="highlight">&</span><br>Développeur Web</h1>
+                    <p class="subtitle">Je crée des expériences web élégantes et performantes.</p>
+                    <p class="description">
+                        Passionné par le design minimaliste et le code propre, je conçois
+                        des interfaces qui allient esthétique et fonctionnalité.
+                    </p>
+                    <div class="btn-group">
+                        <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+                        <a href="#contact" class="btn btn-outline">Me contacter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ==================== ABOUT ==================== -->
+        <section id="about">
+            <div class="container">
+                <span class="section-label fade-in">À propos</span>
+                <h2 class="fade-in">Qui suis-je ?</h2>
+                <div class="about-grid">
+                    <div class="about-text fade-in">
+                        <p>
+                            Je suis un <strong>designer et développeur web</strong> basé à Paris,
+                            spécialisé dans la création d'interfaces modernes et intuitives.
+                            Avec plus de 5 ans d'expérience, j'accompagne mes clients de la
+                            conception à la mise en ligne.
+                        </p>
+                        <p>
+                            J'accorde une attention particulière aux détails, à l'accessibilité
+                            et à la performance. Chaque projet est une nouvelle opportunité
+                            de repousser les limites du web.
+                        </p>
+                        <p>
+                            En dehors du code, je suis passionné de photographie et de
+                            musique électronique — deux univers qui nourrissent ma créativité.
+                        </p>
+                    </div>
+                    <div class="about-image fade-in">
+                        <div class="img-placeholder">
+                            <img src="./assets/images/profile_photo.png" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ==================== SKILLS ==================== -->
+        <section id="skills">
+            <div class="container">
+                <span class="section-label fade-in">Compétences</span>
+                <h2 class="fade-in">Technologies & Outils</h2>
+                <div class="skills-grid">
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-brands fa-figma"></i></span>
+                        <span class="skill-name">Figma / Design</span>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-brands fa-html5"></i></span>
+                        <span class="skill-name">HTML5 & CSS3</span>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-brands fa-js"></i></span>
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-brands fa-react"></i></span>
+                        <span class="skill-name">React / Next.js</span>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-brands fa-node"></i></span>
+                        <span class="skill-name">Node.js</span>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-solid fa-database"></i></span>
+                        <span class="skill-name">PostgreSQL</span>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-brands fa-docker"></i></span>
+                        <span class="skill-name">Docker</span>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <span class="skill-icon"><i class="fa-brands fa-git-alt"></i></span>
+                        <span class="skill-name">Git & CI/CD</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ==================== PROJECTS ==================== -->
+        <section id="projects">
+            <div class="container">
+                <span class="section-label fade-in">Projets</span>
+                <h2 class="fade-in">Réalisations récentes</h2>
+                <div class="projects-grid">
+                    <!-- Projet 1 -->
+                    <div class="project-card fade-in">
+                        <div class="project-img">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div class="project-info">
+                            <h4>Dashboard Analytics</h4>
+                            <span class="tech-stack">React • D3.js • Node</span>
+                            <p>Tableau de bord interactif avec visualisation de données en temps réel.</p>
+                            <div class="project-links">
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Démo</a>
+                                <a href="#"><i class="fa-solid fa-code"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 2 -->
+                    <div class="project-card fade-in">
+                        <div class="project-img">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </div>
+                        <div class="project-info">
+                            <h4>E-commerce Minimal</h4>
+                            <span class="tech-stack">Next.js • Stripe • Tailwind</span>
+                            <p>Boutique en ligne épurée avec paiement intégré et gestion de stock.</p>
+                            <div class="project-links">
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Démo</a>
+                                <a href="#"><i class="fa-solid fa-code"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 3 -->
+                    <div class="project-card fade-in">
+                        <div class="project-img">
+                            <i class="fa-solid fa-mobile-screen-button"></i>
+                        </div>
+                        <div class="project-info">
+                            <h4>App Mobile RH</h4>
+                            <span class="tech-stack">React Native • Firebase</span>
+                            <p>Application de gestion des congés et notes de frais pour PME.</p>
+                            <div class="project-links">
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Démo</a>
+                                <a href="#"><i class="fa-solid fa-code"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 4 -->
+                    <div class="project-card fade-in">
+                        <div class="project-img">
+                            <i class="fa-solid fa-camera-retro"></i>
+                        </div>
+                        <div class="project-info">
+                            <h4>Portfolio Photographe</h4>
+                            <span class="tech-stack">Astro • GSAP • Netlify</span>
+                            <p>Site vitrine avec galerie animée et lazy-loading optimisé.</p>
+                            <div class="project-links">
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Démo</a>
+                                <a href="#"><i class="fa-solid fa-code"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 5 -->
+                    <div class="project-card fade-in">
+                        <div class="project-img">
+                            <i class="fa-solid fa-robot"></i>
+                        </div>
+                        <div class="project-info">
+                            <h4>Chatbot IA</h4>
+                            <span class="tech-stack">Python • FastAPI • OpenAI</span>
+                            <p>Assistant conversationnel connecté à une base de connaissances.</p>
+                            <div class="project-links">
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Démo</a>
+                                <a href="#"><i class="fa-solid fa-code"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Projet 6 -->
+                    <div class="project-card fade-in">
+                        <div class="project-img">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+                        <div class="project-info">
+                            <h4>Landing Page SaaS</h4>
+                            <span class="tech-stack">Vue.js • Nuxt • Prismic</span>
+                            <p>Page d'atterrissage A/B testée avec CMS headless intégré.</p>
+                            <div class="project-links">
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Démo</a>
+                                <a href="#"><i class="fa-solid fa-code"></i> Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+        <!-- ==================== CONTACT (avec formulaire) ==================== -->
+        <section id="contact">
+            <div class="container">
+                <span class="section-label fade-in">Contact</span>
+                <h2 class="fade-in">Travaillons ensemble</h2>
+                <div class="contact-wrapper fade-in">
+                    <p>
+                        Vous avez un projet en tête ? Une idée à concrétiser ?
+                        N'hésitez pas à me contacter, je serais ravi d'échanger avec vous.
+                    </p>
+                    
+                    <!-- Formulaire de contact -->
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+    
+                    <div class="contact-links">
+                        <a href="mailto:contact@monportfolio.fr" class="contact-link"><i class="fa-solid fa-envelope"></i> Email</a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-link"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="contact-link"><i class="fa-brands fa-github"></i> GitHub</a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener" class="contact-link"><i class="fa-brands fa-twitter"></i> Twitter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 MonPortfolio — Designé & Développé avec <i class="fa-solid fa-heart"></i></p>
+        </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script src="assets/js/index.js"></script>
+</body>
+</html>
